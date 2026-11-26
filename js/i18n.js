@@ -1,0 +1,178 @@
+// English and Chinese interface text. Question text comes with the questions themselves.
+const STRINGS = {
+  en: {
+    "nav.sprint": "Sprint", "nav.speed": "80 in 8", "nav.seq": "Sequences", "nav.prob": "Probability", "nav.market": "Market making", "nav.progress": "Progress",
+    "theme": "Switch light or dark theme", "lang": "中文",
+    "home.title": "Practise for trading interviews",
+    "home.lead": "Quick drills for the tests trading firms use: mental maths against the clock, number sequences, probability puzzles and a market-making game. Your scores stay in this browser.",
+    "home.daily": "Today's sprint", "home.dailyText": "The same questions for everyone today. 2 minutes, all four operations.",
+    "home.dailyBest": "Your best today: {n}", "home.dailyNone": "Not played yet today.",
+    "home.streak": "{n}-day streak", "home.streakNone": "Finish any drill to start a streak.",
+    "home.best": "Best: {v}", "home.avg": "Average: {v}", "home.recent": "Last 5 rounds: {v}", "home.play": "Start", "home.open": "Open",
+    "card.sprint": "Arithmetic sprint", "card.sprintText": "Add, subtract, multiply and divide for 2 minutes. A right answer moves you on straight away.",
+    "card.speed": "80 in 8", "card.speedText": "80 harder questions in 8 minutes: decimals, fractions, percentages, squares and equations.",
+    "card.seq": "Sequences", "card.seqText": "Find the next number. Ten sequences, with the rule shown after each one.",
+    "card.prob": "Probability", "card.probText": "Dice, cards, coins and expected value, with a worked solution for every question.",
+    "card.market": "Market making", "card.marketText": "Quote prices on six hidden cards while traders who know more than you trade against you.",
+
+    "sprint.title": "Arithmetic sprint",
+    "sprint.lead": "The classic first-round test: as many as you can before time runs out. There's no Enter key to press: a right answer moves you on.",
+    "set.time": "Time", "set.min": "{n} min", "set.ops": "Questions", "set.ranges": "Number ranges",
+    "set.addLabel": "Addition (subtraction is the reverse)", "set.mulLabel": "Multiplication (division is the reverse)",
+    "set.from": "from", "set.to": "to", "set.reset": "Standard settings", "set.custom": "Custom settings: scores are compared only with runs using the same settings.",
+    "op.add": "Addition", "op.sub": "Subtraction", "op.mul": "Multiplication", "op.div": "Division",
+    "btn.start": "Start", "btn.daily": "Today's challenge", "btn.again": "Again", "btn.quit": "Stop", "btn.next": "Next", "btn.check": "Check",
+    "btn.skip": "Skip", "btn.show": "Show answer", "btn.copy": "Copy result", "btn.copied": "Copied", "btn.results": "See results",
+    "run.score": "Score {n}", "run.q": "Question {i} of {n}", "run.answer": "Answer",
+    "run.speedHint": "Press Enter to submit, or to skip a blank answer. Fractions as 5/12.",
+    "done.timeUp": "Time's up", "done.finished": "Finished", "done.score": "Score", "done.best": "Best with these settings: {n}",
+    "done.newBest": "New best!", "done.avg": "{s} s per right answer on average",
+    "done.counts": "{c} right, {w} wrong, {s} skipped",
+    "done.byType": "By question type", "th.type": "Type", "th.answered": "Right", "th.avg": "Average time",
+    "done.slowest": "Your slowest right answers", "done.chart": "Your scores with these settings",
+    "done.share": "Quant Dojo daily sprint, {d}: {n} right in 2 minutes",
+    "cat.add": "Addition", "cat.sub": "Subtraction", "cat.mul": "Multiplication", "cat.div": "Division",
+    "cat.mul2": "2-digit × 2-digit", "cat.addsub3": "3-digit adding and subtracting", "cat.decimal": "Decimals",
+    "cat.fraction": "Fractions", "cat.percent": "Percentages", "cat.square": "Squares and square roots",
+    "cat.algebra": "Simple equations", "cat.division": "Long division",
+
+    "speed.title": "80 in 8",
+    "speed.lead": "80 questions in 8 minutes, harder than the sprint: decimals, fractions, percentages, squares and simple equations, like the numerical tests some trading firms set. You can't go back.",
+
+    "seq.title": "Number sequences",
+    "seq.lead": "Find the next number. Every sequence has exactly one answer that fits a simple rule, and the rule is shown after you answer.",
+    "level": "Level", "lvl.mixed": "Mixed", "lvl.1": "Easy", "lvl.2": "Medium", "lvl.3": "Hard",
+    "seq.q": "Sequence {i} of {n}", "fb.right": "Right!", "fb.wrong": "Not quite. The answer is {a}.", "fb.rule": "Rule:",
+    "seq.done": "{c} of {n} right in {t}", "seq.chart": "Sequences: right answers per round",
+
+    "prob.title": "Probability and expected value",
+    "prob.lead": "Interview-style questions with exact answers. Type a fraction (5/36), a decimal to 3 significant figures (0.139) or a percentage (13.9%).",
+    "prob.q": "Question {i} of {n}", "prob.decimal": "Give a decimal.", "prob.solution": "Solution",
+    "prob.done": "{c} of {n} right", "prob.chart": "Probability: % right per round", "prob.review": "Review",
+
+    "mm.title": "Market-making game",
+    "mm.rule1": "Six cards are dealt face down from a normal deck. Aces count 1, jacks 11, queens 12 and kings 13.",
+    "mm.rule2": "Each round, quote a bid (the price you'll buy at) and an ask (the price you'll sell at) for the total of all six cards. They can be at most 4 apart.",
+    "mm.rule3": "Five traders respond. Three have each seen one of the hidden cards and trade when your price is wrong against what they know. Two trade at random.",
+    "mm.rule4": "Then one card is turned over. After six rounds every card is showing and you settle at the total. You can hold at most 15 contracts either way.",
+    "mm.hints": "Show the fair value from the cards turned over so far", "mm.start": "Deal",
+    "mm.round": "Round {i} of {n}", "mm.pos": "Position", "mm.cash": "Cash", "mm.mtm": "Profit at fair value", "mm.fair": "Fair value",
+    "mm.bid": "Bid", "mm.ask": "Ask", "mm.quote": "Quote", "mm.centre": "Centre on fair value",
+    "mm.err.number": "Enter a bid and an ask.", "mm.err.order": "Your ask must be higher than your bid.", "mm.err.width": "Your bid and ask can be at most 4 apart.",
+    "mm.log": "Trades", "mm.none": "Round {i}: nobody traded.",
+    "mm.buy": "Trader {t} bought {q} at {p}", "mm.sell": "Trader {t} sold {q} at {p}",
+    "mm.total": "The six cards total {n}.", "mm.pnl": "Your profit", "mm.bench": "A market maker who always quoted fair value ± 2 made {v} in this game.",
+    "mm.knew": "What the traders knew", "mm.saw": "Trader {t} saw {c}", "mm.random": "Trader {t} traded at random",
+    "mm.theirPnl": "their profit {v}",
+    "mm.tip": "Tip: when someone buys from you, they may have seen a high card, so move your next quote up (and down after a sale). Market makers earn the spread from random traders and lose it to informed ones.",
+    "mm.chart": "Market making: profit per game", "mm.again": "Deal again",
+
+    "pr.title": "Your progress", "pr.lead": "Saved in this browser only, so clearing your browsing data deletes it. Export a copy to keep it or move it to another device.",
+    "pr.sprint": "Sprint best (standard 2 min)", "pr.speed": "80 in 8 best", "pr.seq": "Sequences best round", "pr.prob": "Probability, last 5 rounds",
+    "pr.market": "Market making, average profit", "pr.streak": "Days in a row", "pr.rounds": "{n} rounds", "pr.none": "—",
+    "pr.sprintChart": "Sprint scores (standard settings)", "pr.speedChart": "80 in 8 scores",
+    "pr.export": "Export", "pr.import": "Import", "pr.reset": "Delete my results", "pr.confirm": "Delete all your saved results from this browser?",
+    "pr.imported": "Imported {n} results.", "pr.badFile": "That file isn't a Quant Dojo export.",
+
+    "chart.attempt": "Attempt", "chart.score": "Score", "chart.date": "Date", "chart.table": "Show as a table", "chart.empty": "Finish a round to see your progress here.",
+    "chart.best": "best",
+    "kp.del": "Delete", "kp.ok": "Enter",
+    "foot": "Quant Dojo is a practice tool and isn't connected to any firm. Your results stay in your browser.",
+    "foot.source": "Source code",
+  },
+  zh: {
+    "nav.sprint": "速算", "nav.speed": "8 分钟 80 题", "nav.seq": "数列", "nav.prob": "概率", "nav.market": "做市", "nav.progress": "进度",
+    "theme": "切换浅色或深色主题", "lang": "EN",
+    "home.title": "交易岗面试练习",
+    "home.lead": "针对交易公司常用测试的快速练习：限时心算、数列、概率题和做市游戏。你的成绩只保存在本浏览器中。",
+    "home.daily": "今日速算挑战", "home.dailyText": "今天每个人的题目都一样。2 分钟，加减乘除。",
+    "home.dailyBest": "你今天的最好成绩：{n}", "home.dailyNone": "今天还没玩。",
+    "home.streak": "已连续 {n} 天", "home.streakNone": "完成任意一项练习即可开始连续打卡。",
+    "home.best": "最好成绩：{v}", "home.avg": "平均：{v}", "home.recent": "最近 5 轮：{v}", "home.play": "开始", "home.open": "打开",
+    "card.sprint": "速算冲刺", "card.sprintText": "2 分钟内做加减乘除，答对即自动进入下一题。",
+    "card.speed": "8 分钟 80 题", "card.speedText": "8 分钟内完成 80 道更难的题：小数、分数、百分数、平方和方程。",
+    "card.seq": "数列", "card.seqText": "找出下一个数。每轮 10 道，答完会显示规律。",
+    "card.prob": "概率", "card.probText": "骰子、扑克牌、硬币和期望值，每道题都有详细解答。",
+    "card.market": "做市", "card.marketText": "为六张暗牌报价，而比你知道更多的交易员会和你交易。",
+
+    "sprint.title": "速算冲刺",
+    "sprint.lead": "经典的第一轮测试：在时间结束前尽量多答。不需要按回车，答对就会自动进入下一题。",
+    "set.time": "时间", "set.min": "{n} 分钟", "set.ops": "题型", "set.ranges": "数字范围",
+    "set.addLabel": "加法（减法为其逆运算）", "set.mulLabel": "乘法（除法为其逆运算）",
+    "set.from": "从", "set.to": "到", "set.reset": "恢复标准设置", "set.custom": "自定义设置：成绩只与相同设置下的成绩比较。",
+    "op.add": "加法", "op.sub": "减法", "op.mul": "乘法", "op.div": "除法",
+    "btn.start": "开始", "btn.daily": "今日挑战", "btn.again": "再来一次", "btn.quit": "停止", "btn.next": "下一题", "btn.check": "提交",
+    "btn.skip": "跳过", "btn.show": "显示答案", "btn.copy": "复制成绩", "btn.copied": "已复制", "btn.results": "查看结果",
+    "run.score": "得分 {n}", "run.q": "第 {i} / {n} 题", "run.answer": "答案",
+    "run.speedHint": "按回车提交；留空按回车则跳过。分数请写成 5/12。",
+    "done.timeUp": "时间到", "done.finished": "完成", "done.score": "得分", "done.best": "相同设置下的最好成绩：{n}",
+    "done.newBest": "新纪录！", "done.avg": "平均每道答对的题用时 {s} 秒",
+    "done.counts": "答对 {c}，答错 {w}，跳过 {s}",
+    "done.byType": "按题型", "th.type": "题型", "th.answered": "答对", "th.avg": "平均用时",
+    "done.slowest": "你答对但最慢的题", "done.chart": "相同设置下的历次成绩",
+    "done.share": "Quant Dojo 每日速算，{d}：2 分钟答对 {n} 题",
+    "cat.add": "加法", "cat.sub": "减法", "cat.mul": "乘法", "cat.div": "除法",
+    "cat.mul2": "两位数 × 两位数", "cat.addsub3": "三位数加减", "cat.decimal": "小数",
+    "cat.fraction": "分数", "cat.percent": "百分数", "cat.square": "平方与平方根",
+    "cat.algebra": "简单方程", "cat.division": "多位数除法",
+
+    "speed.title": "8 分钟 80 题",
+    "speed.lead": "8 分钟 80 道题，比速算更难：小数、分数、百分数、平方和简单方程，类似一些交易公司的数字测试。答过的题不能返回。",
+
+    "seq.title": "数列",
+    "seq.lead": "找出下一个数。每个数列都只有一个符合简单规律的答案，答完会显示规律。",
+    "level": "难度", "lvl.mixed": "混合", "lvl.1": "简单", "lvl.2": "中等", "lvl.3": "困难",
+    "seq.q": "第 {i} / {n} 个数列", "fb.right": "答对了！", "fb.wrong": "不对，答案是 {a}。", "fb.rule": "规律：",
+    "seq.done": "用时 {t}，答对 {c} / {n}", "seq.chart": "数列：每轮答对数",
+
+    "prob.title": "概率与期望",
+    "prob.lead": "面试风格的题目，答案精确。可以输入分数（5/36）、保留 3 位有效数字的小数（0.139）或百分数（13.9%）。",
+    "prob.q": "第 {i} / {n} 题", "prob.decimal": "请给出小数。", "prob.solution": "解答",
+    "prob.done": "答对 {c} / {n}", "prob.chart": "概率：每轮正确率（%）", "prob.review": "回顾",
+
+    "mm.title": "做市游戏",
+    "mm.rule1": "从一副普通扑克牌中发六张暗牌。A 算 1，J 算 11，Q 算 12，K 算 13。",
+    "mm.rule2": "每轮为六张牌的总点数报一个买价（你愿意买入的价格）和卖价（你愿意卖出的价格），两者相差不能超过 4。",
+    "mm.rule3": "五位交易员会回应。其中三位各看过一张暗牌，当你的报价与他们掌握的信息不符时就会交易；另外两位随机交易。",
+    "mm.rule4": "然后翻开一张牌。六轮后所有牌都已翻开，按总点数结算。你的持仓多空均不能超过 15 份。",
+    "mm.hints": "根据已翻开的牌显示公允价值", "mm.start": "发牌",
+    "mm.round": "第 {i} / {n} 轮", "mm.pos": "持仓", "mm.cash": "现金", "mm.mtm": "按公允价值计的盈亏", "mm.fair": "公允价值",
+    "mm.bid": "买价", "mm.ask": "卖价", "mm.quote": "报价", "mm.centre": "以公允价值为中心",
+    "mm.err.number": "请输入买价和卖价。", "mm.err.order": "卖价必须高于买价。", "mm.err.width": "买价和卖价最多相差 4。",
+    "mm.log": "成交记录", "mm.none": "第 {i} 轮：无人交易。",
+    "mm.buy": "交易员 {t} 以 {p} 买入 {q} 份", "mm.sell": "交易员 {t} 以 {p} 卖出 {q} 份",
+    "mm.total": "六张牌的总点数是 {n}。", "mm.pnl": "你的盈亏", "mm.bench": "在这局中，一个始终以公允价值 ± 2 报价的做市商的盈亏是 {v}。",
+    "mm.knew": "交易员掌握的信息", "mm.saw": "交易员 {t} 看过 {c}", "mm.random": "交易员 {t} 随机交易",
+    "mm.theirPnl": "他的盈亏 {v}",
+    "mm.tip": "提示：有人从你这里买入时，他可能看到了一张大牌，所以下一轮应调高报价（有人卖出则调低）。做市商从随机交易者身上赚取价差，却会把价差输给知情交易者。",
+    "mm.chart": "做市：每局盈亏", "mm.again": "再发一局",
+
+    "pr.title": "你的进度", "pr.lead": "只保存在本浏览器中，清除浏览数据会将其删除。可以导出一份备份，或转移到其他设备。",
+    "pr.sprint": "速算最好成绩（标准 2 分钟）", "pr.speed": "8 分钟 80 题最好成绩", "pr.seq": "数列最好一轮", "pr.prob": "概率，最近 5 轮",
+    "pr.market": "做市，平均盈亏", "pr.streak": "连续天数", "pr.rounds": "{n} 轮", "pr.none": "—",
+    "pr.sprintChart": "速算成绩（标准设置）", "pr.speedChart": "8 分钟 80 题成绩",
+    "pr.export": "导出", "pr.import": "导入", "pr.reset": "删除我的成绩", "pr.confirm": "要从本浏览器删除所有已保存的成绩吗？",
+    "pr.imported": "已导入 {n} 条成绩。", "pr.badFile": "这个文件不是 Quant Dojo 的导出文件。",
+
+    "chart.attempt": "次数", "chart.score": "成绩", "chart.date": "日期", "chart.table": "以表格显示", "chart.empty": "完成一轮后，这里会显示你的进度。",
+    "chart.best": "最好",
+    "kp.del": "删除", "kp.ok": "确定",
+    "foot": "Quant Dojo 是练习工具，与任何公司无关。你的成绩只保存在你的浏览器中。",
+    "foot.source": "源代码",
+  },
+};
+
+let current = "en";
+export const lang = () => current;
+export function setLang(l) { current = STRINGS[l] ? l : "en"; document.documentElement.lang = current === "zh" ? "zh-CN" : "en"; }
+export function t(key, vars = {}) {
+  const s = STRINGS[current][key] ?? STRINGS.en[key] ?? key;
+  return s.replace(/\{(\w+)\}/g, (_, k) => (vars[k] ?? `{${k}}`));
+}
+/** Pick the right language from an { en, zh } pair. */
+export const L = (pair) => (pair ? pair[current] ?? pair.en : "");
+export function applyStatic(root = document) {
+  for (const el of root.querySelectorAll("[data-i18n]")) el.textContent = t(el.dataset.i18n);
+  for (const el of root.querySelectorAll("[data-i18n-label]")) el.setAttribute("aria-label", t(el.dataset.i18nLabel));
+}
+export const KEYS = { en: Object.keys(STRINGS.en), zh: Object.keys(STRINGS.zh) };

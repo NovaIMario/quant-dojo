@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quant Dojo</title>
+<meta name="description" content="Practise for trading interviews: a 2-minute arithmetic sprint, 80 questions in 8 minutes, number sequences, probability puzzles with worked solutions and a market-making game.">
+<meta name="theme-color" content="#11161d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a78d6'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='700' text-anchor='middle' fill='white'%3E%CE%A3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>
+  try { const th = localStorage.getItem("quant-dojo:theme"); if (th === "light" || th === "dark") document.documentElement.dataset.theme = th; } catch {}
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><span class="logo" aria-hidden="true">Σ</span>Quant Dojo</a>
+  <nav id="tabs" aria-label="Drills">
+    <a href="#sprint" data-i18n="nav.sprint">Sprint</a>
+    <a href="#speed" data-i18n="nav.speed">80 in 8</a>
+    <a href="#seq" data-i18n="nav.seq">Sequences</a>
+    <a href="#prob" data-i18n="nav.prob">Probability</a>
+    <a href="#market" data-i18n="nav.market">Market making</a>
+    <a href="#progress" data-i18n="nav.progress">Progress</a>
+  </nav>
+  <div class="tools">
+    <button type="button" id="langBtn" class="tool">中文</button>
+    <button type="button" id="themeBtn" class="tool" data-i18n-label="theme" aria-label="Switch light or dark theme">◐</button>
+  </div>
+</header>
+<main>
+  <section id="home" class="view"></section>
+  <section id="sprint" class="view" hidden></section>
+  <section id="speed" class="view" hidden></section>
+  <section id="seq" class="view" hidden></section>
+  <section id="prob" class="view" hidden></section>
+  <section id="market" class="view" hidden></section>
+  <section id="progress" class="view" hidden></section>
+  <noscript><p>Quant Dojo needs JavaScript.</p></noscript>
+</main>
+<footer>
+  <p><span data-i18n="foot">Quant Dojo is a practice tool and isn't connected to any firm. Your results stay in your browser.</span>
+  <a href="https://github.com/NovaIMario/quant-dojo" data-i18n="foot.source">Source code</a></p>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
